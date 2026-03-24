@@ -1,0 +1,11 @@
+# Data
+data/
+
+# Build / Cache
+.dist/
+__pycache__/
+
+# Analysis notes & scratch results
+*.md
+!README.md
+results 2.txt
