@@ -1,12 +1,8 @@
-# HydroTrack — Non-Invasive Hydration Monitoring via NIR Spectroscopy
+# HydroTrack — Non-Invasive Hydration Monitoring via multiwavelengh optical sensor
 
 ## Overview
 
-HydroTrack explores whether **non-invasive near-infrared (NIR) optical spectroscopy** can predict changes in blood osmolarity — a gold-standard biomarker for hydration status. An 18-channel spectral sensor (410–940 nm) captures optical absorbance through the skin at two time points (pre- and post-hydration), and we build a **differential osmolarity regression model** that maps the spectral change to the measured change in osmolarity (ΔmOsm/L).
-
-### Theoretical Basis
-
-Water absorbs strongly in the NIR region (~900–940 nm). When a subject hydrates, blood plasma water content increases, lowering osmolarity and altering the optical absorption profile. By computing the **paired difference** in Optical Density (OD) spectra between a dehydrated state (T0) and a hydrated state (T1), we isolate the hydration-induced spectral signature while canceling out static tissue contributions (skin pigmentation, sensor placement, etc.).
+HydroTrack explores whether **non-invasive optical spectroscopy** can predict changes in blood osmolarity — a gold-standard biomarker for hydration status. An 18-channel spectral sensor (410–940 nm) captures optical absorbance through the skin at two time points (pre- and post-hydration), and we build a **differential osmolarity regression model** that maps the spectral change to the measured change in osmolarity (ΔmOsm/L).
 
 ## Pipeline
 
@@ -47,17 +43,3 @@ HydroTrack/
 └── output/                # Generated datasets, plots, results
 ```
 
-## Requirements
-
-- Python 3.8+
-- numpy, pandas, scikit-learn, matplotlib, seaborn
-
-## Usage
-
-```bash
-# Generate the paired-difference dataset
-python -m src.pipeline
-
-# Run analysis
-python -m src.analysis
-```
